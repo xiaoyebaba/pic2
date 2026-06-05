@@ -1,0 +1,18 @@
+{
+  "name": "图片轮播",
+  "short_name": "图片轮播",
+  "description": "一个用图片链接驱动的轮播网页。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

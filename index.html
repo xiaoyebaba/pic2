@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0f14" />
+    <title>图片轮播</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="carousel" aria-label="图片轮播">
+      <img id="currentImage" src="" alt="轮播图" />
+      <button class="nav-button prev" id="prevSlide" type="button" aria-label="上一页">
+        <span aria-hidden="true">&lsaquo;</span>
+      </button>
+      <button class="nav-button next" id="nextSlide" type="button" aria-label="下一页">
+        <span aria-hidden="true">&rsaquo;</span>
+      </button>
+
+      <aside class="quick-add" id="quickAdd" aria-label="添加图片链接">
+        <form class="link-form" id="linkForm">
+          <input id="imageUrlInput" type="url" placeholder="粘贴图片链接" aria-label="图片链接" />
+          <button class="link-submit" type="submit" aria-label="添加图片链接">+</button>
+        </form>
+        <button class="hide-button" id="hideQuickAdd" type="button" aria-label="隐藏添加图片快捷方式">×</button>
+      </aside>
+
+      <button class="show-quick-add" id="showQuickAdd" type="button" aria-label="显示添加图片快捷方式" hidden>
+        <span aria-hidden="true">+</span>
+      </button>
+    </main>
+
+    <script src="images.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #0b0f14;
+  color: #fff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Microsoft YaHei", sans-serif;
+}
+
+.carousel {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: #0b0f14;
+}
+
+.carousel img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: clamp(48px, 6vw, 76px);
+  height: clamp(48px, 6vw, 76px);
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.48);
+  color: #fff;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  font: inherit;
+  line-height: 1;
+  transition:
+    background 160ms ease,
+    transform 160ms ease;
+}
+
+.nav-button span {
+  display: block;
+  transform: translateY(-2px);
+  font-size: clamp(2.4rem, 6vw, 4.4rem);
+  font-weight: 300;
+}
+
+.nav-button:hover {
+  background: rgba(0, 0, 0, 0.72);
+}
+
+.nav-button:active {
+  transform: translateY(-50%) scale(0.96);
+}
+
+.nav-button:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, 0.8);
+  outline-offset: 4px;
+}
+
+.prev {
+  left: clamp(12px, 3vw, 34px);
+}
+
+.next {
+  right: clamp(12px, 3vw, 34px);
+}
+
+.quick-add {
+  position: absolute;
+  right: clamp(14px, 3vw, 34px);
+  bottom: clamp(14px, 3vw, 34px);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.42);
+  backdrop-filter: blur(10px);
+}
+
+.link-submit,
+.hide-button,
+.show-quick-add {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #10151b;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  font: inherit;
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.link-form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.link-form input {
+  width: min(56vw, 320px);
+  height: 44px;
+  border: 0;
+  border-radius: 999px;
+  padding: 0 16px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #10151b;
+  font: inherit;
+  outline: none;
+}
+
+.link-form input::placeholder {
+  color: rgba(16, 21, 27, 0.58);
+}
+
+.link-form input:focus-visible,
+.link-submit:focus-visible,
+.hide-button:focus-visible,
+.show-quick-add:focus-visible {
+  outline: 3px solid rgba(255, 255, 255, 0.8);
+  outline-offset: 3px;
+}
+
+.hide-button {
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-size: 1.4rem;
+}
+
+.show-quick-add {
+  position: absolute;
+  right: clamp(14px, 3vw, 34px);
+  bottom: clamp(14px, 3vw, 34px);
+  background: rgba(255, 255, 255, 0.3);
+  color: #fff;
+  backdrop-filter: blur(8px);
+}
+
+.show-quick-add[hidden],
+.quick-add[hidden] {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .carousel img {
+    object-fit: contain;
+  }
+}
